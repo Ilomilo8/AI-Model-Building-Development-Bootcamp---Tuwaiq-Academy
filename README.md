@@ -1,0 +1,65 @@
+<div align="center">
+
+# 🤖 AI Model Building & Development Bootcamp
+
+### Tuwaiq Academy
+
+A collection of all my projects and assignments from the **AI Model Building & Development Bootcamp** at Tuwaiq Academy, from data cleaning and classic machine learning onward.
+
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-2.x-150458?logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.7-F7931E?logo=scikitlearn&logoColor=white)
+![Status](https://img.shields.io/badge/bootcamp-in%20progress-brightgreen)
+
+</div>
+
+---
+
+## 📂 Projects
+
+| # | Project | Topic | Description | Highlights |
+|:-:|---|:-:|---|---|
+| 1 | [**Supervised ML Tasks**](supervised_ML_Tasks/) | Supervised Learning | Predict customer spending from messy e-commerce data. One **classification** project (will the customer be a high spender?) and one **regression** project (how much will they spend?). | 13 models compared · GridSearchCV tuning · best: **SVC** (ROC-AUC 0.764) and **SVR** (R² 0.467) |
+
+> Each project lives in its own folder with a README, notebooks, data and a `requirements.txt`. Click a project name to open it.
+
+---
+
+## 🗂️ Repository Structure
+
+```
+.
+├── README.md                     ← you are here
+└── supervised_ML_Tasks/          ← Project 1: Supervised Learning
+    ├── README.md
+    ├── data_prep.py
+    ├── data/
+    ├── classification/
+    └── regression/
+```
+
+---
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/Ilomilo8/AI-Model-Building-Development-Bootcamp---Tuwaiq-Academy.git
+cd AI-Model-Building-Development-Bootcamp---Tuwaiq-Academy/<project-folder>
+pip install -r requirements.txt
+jupyter notebook
+```
+
+---
+
+## 🛠️ Tech Stack
+
+`Python` · `pandas` · `NumPy` · `scikit-learn` · `matplotlib` · `seaborn` · `Jupyter`
+
+---
+
+<div align="center">
+
+**Built during the Tuwaiq Academy AI Bootcamp** 🇸🇦
+
+</div>
