@@ -21,8 +21,9 @@ A collection of all my projects and assignments from the **AI Model Building & D
 | # | Project | Topic | Description | Highlights |
 |:-:|---|:-:|---|---|
 | 1 | [**Supervised ML Tasks**](supervised_ML_Tasks/) | Supervised Learning | Predict customer spending from messy e-commerce data. One **classification** project (will the customer be a high spender?) and one **regression** project (how much will they spend?). | 13 models compared · GridSearchCV tuning · best: **SVC** (ROC-AUC 0.764) and **SVR** (R² 0.467) |
+| 2 | [**Unsupervised ML Task**](unsupervised_ML_Tasks/) | Unsupervised Learning | Segment the same customers with **no target**: clustering (K-Means, Hierarchical, DBSCAN), PCA and anomaly detection (Isolation Forest, LOF). | 3 customer segments · loyal high-value group has a **62%** high-spender rate · 13 unusual customers found |
 
-> Each project lives in its own folder with a README, notebooks, data and a `requirements.txt`. Click a project name to open it.
+> Each project lives in its own folder with its own README and notebooks. Click a project name to open it. Projects 1 and 2 use the same customer data, which is cleaned once by `supervised_ML_Tasks/data_prep.py`.
 
 ---
 
@@ -31,12 +32,15 @@ A collection of all my projects and assignments from the **AI Model Building & D
 ```
 .
 ├── README.md                     ← you are here
-└── supervised_ML_Tasks/          ← Project 1: Supervised Learning
+├── supervised_ML_Tasks/          ← Project 1: Supervised Learning
+│   ├── README.md
+│   ├── data_prep.py              (shared data cleaning)
+│   ├── data/
+│   ├── classification/
+│   └── regression/
+└── unsupervised_ML_Tasks/        ← Project 2: Unsupervised Learning
     ├── README.md
-    ├── data_prep.py
-    ├── data/
-    ├── classification/
-    └── regression/
+    └── customer_segmentation.ipynb
 ```
 
 ---
